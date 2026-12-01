@@ -31,7 +31,7 @@ paths:
                     x-stoplight:
                       id: gv6plkiqycg31
                   jgjhjh:
-                    type: string
+                    $ref: 'https://x-21143.stoplight-dev.com/api/v1/projects/testvulr/kjhgfhj/nodes/reference/l;kjhghfjjkhjk.yaml/components/schemas/User?mid=2'
                     x-stoplight:
                       id: 9sciid4xd0jpo
         '404':
