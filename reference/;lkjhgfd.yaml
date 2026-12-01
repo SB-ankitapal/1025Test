@@ -209,3 +209,4 @@ components:
         - emailVerified
       x-stoplight:
         id: s8fqp5f0uxxe8
+x-internal: true
